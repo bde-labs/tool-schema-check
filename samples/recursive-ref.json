@@ -1,0 +1,43 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "save_outline",
+      "description": "Synthetic tool.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "outline": {
+            "$ref": "#/$defs/node"
+          }
+        },
+        "required": [
+          "outline"
+        ],
+        "additionalProperties": false,
+        "$defs": {
+          "node": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "children": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/node"
+                }
+              }
+            },
+            "required": [
+              "label",
+              "children"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "strict": true
+    }
+  }
+]
