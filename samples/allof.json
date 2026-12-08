@@ -1,0 +1,36 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "set_priority",
+      "description": "Synthetic tool.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "task": {
+            "type": "string"
+          },
+          "level": {
+            "allOf": [
+              {
+                "type": "string"
+              },
+              {
+                "enum": [
+                  "low",
+                  "high"
+                ]
+              }
+            ]
+          }
+        },
+        "required": [
+          "task",
+          "level"
+        ],
+        "additionalProperties": false
+      },
+      "strict": true
+    }
+  }
+]
