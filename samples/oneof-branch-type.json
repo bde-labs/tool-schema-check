@@ -1,0 +1,32 @@
+[
+  {
+    "name": "find_record",
+    "description": "Synthetic tool.",
+    "input_schema": {
+      "type": "object",
+      "oneOf": [
+        {
+          "properties": {
+            "id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id"
+          ]
+        },
+        {
+          "properties": {
+            "name": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "name"
+          ]
+        }
+      ]
+    },
+    "strict": false
+  }
+]
